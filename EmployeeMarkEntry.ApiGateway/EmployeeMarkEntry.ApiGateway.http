@@ -1,0 +1,6 @@
+@EmployeeMarkEntry.ApiGateway_HostAddress = http://localhost:5231
+
+GET {{EmployeeMarkEntry.ApiGateway_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
